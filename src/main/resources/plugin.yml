@@ -1,0 +1,4 @@
+name: timedborder
+version: '1.0-SNAPSHOT'
+main: site.frii.ctih1.timedborder.Timedborder
+api-version: '1.21'
